@@ -146,3 +146,43 @@
 - `reports/figures/J09_comparaison_taux_age.html`
 - `reports/figures/J09_carte_chomage_jeunes.html`
 
+---
+
+## J10 — Catégories socioprofessionnelles et profils territoriaux
+
+**Projet :** GeoMobility360 AI  
+**Date :** 28 novembre 2026  
+**Thématique :** Socioeconomic Intelligence, PCS & GeoAnalytics
+
+### Travaux
+
+- Exploration des données INSEE ACT4, ACT5 et POP6 — RP2023.
+- Classification des six grands groupes socioprofessionnels des actifs occupés.
+- Segmentation par sexe et groupe d'âge : 15–24, 25–54 et 55–64 ans.
+- Calcul des effectifs et proportions par catégorie.
+- Comparaisons communales et départementales avec DuckDB/SQL.
+- Préparation des indicateurs géographiques et des visualisations Plotly.
+
+### Résultats vérifiés
+
+- Nombre de communes intégrées : 1266.
+- Couverture des catégories socioprofessionnelles : Oui.
+- Cohérence des proportions : Oui.
+- Principaux contrastes territoriaux : Oui.
+- Cartes et graphiques : Validé.
+
+### À valider
+
+- Absence de doubles comptes entre ACT4 et ACT5.
+- Cohérence des effectifs et des jointures géographiques.
+- Disponibilité des PCS détaillées.
+- Distinction des populations de référence ACT5 et POP6.
+- Sauvegarde et relecture des fichiers.
+
+### Preuves
+
+- `notebooks/J10_categories_socioprofessionnelles.ipynb`
+- `data/processed/J10_PCS_sexe_age_2023.parquet`
+- `data/processed/J10_indicateurs_PCS_2023.parquet`
+- `reports/figures/J10_PCS_age.html`
+- `reports/figures/J10_carte_cadres.html`
