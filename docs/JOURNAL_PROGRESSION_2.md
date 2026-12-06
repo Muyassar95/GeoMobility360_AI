@@ -16,13 +16,8 @@
 - Préparation des indicateurs communaux et des visualisations Plotly.
 - Harmonisation des arrondissements parisiens.
 
-### Résultats vérifiés
 
-- Nombre de communes intégrées : 1266.
-- Cohérence des indicateurs : Oui.
-- Architecture Bronze/Silver/Gold : Oui.
-
-### À valider
+### Tâches
 
 - Correspondance des modalités EMPFORM et EMP_ACTIVITY.
 - Complétude des données et absence de doubles comptes.
@@ -58,7 +53,7 @@
 - Analyse des relations entre scolarisation, activité, emploi et chômage des 18–24 ans.
 - Mesure de la volumétrie, de la mémoire et des performances DuckDB.
 
-### À valider
+### Tâches
 
 - Cohérence des effectifs et des dénominateurs.
 - Comparaison des taux avec les références INSEE.
