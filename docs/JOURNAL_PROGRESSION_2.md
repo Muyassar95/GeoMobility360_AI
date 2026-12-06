@@ -1,7 +1,7 @@
 ## J11 — Conditions d'emploi, secteurs économiques et initiation au Big Data
 
 **Projet :** GeoMobility360 AI  
-**Date :** 01 décembre 2026
+**Date :** 01 décembre 2026 
 **Thématique :** Socioeconomic Intelligence, Data Engineering & Big Data
 
 ### Travaux
