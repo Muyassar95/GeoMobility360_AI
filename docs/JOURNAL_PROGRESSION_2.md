@@ -53,7 +53,7 @@
 - Analyse des relations entre scolarisation, activité, emploi et chômage des 18–24 ans.
 - Mesure de la volumétrie, de la mémoire et des performances DuckDB.
 
-### Tâches
+### Tâches effectuées
 
 - Cohérence des effectifs et des dénominateurs.
 - Comparaison des taux avec les références INSEE.
@@ -71,4 +71,41 @@
 
 ---
 
+## J13 — Niveaux de diplôme, disparités éducatives et Big Data
+
+**Projet :** GeoMobility360 AI  
+**Date :** 8 décembre 2026 
+**Thématique :** Education Analytics, GeoAnalytics & Big Data
+
+### Travaux
+
+- Exploration des données INSEE FOR2 — Recensement 2023.
+- Extraction SQL des données franciliennes avec DuckDB.
+- Conservation des sept niveaux de diplôme et des onze classes d'âge originales.
+- Harmonisation des arrondissements parisiens.
+- Segmentation par sexe et groupe d'âge : 15–24, 25–54, 55–64 et 65 ans ou plus.
+- Construction des dix indicateurs communaux de formation.
+- Comparaisons communales et départementales.
+- Analyse des relations entre diplômes, emploi, chômage et PCS.
+- Préparation de graphiques, heatmaps et cartes interactives Plotly.
+- Introduction du partitionnement Parquet par année et département.
+- Benchmark des performances de lecture avec DuckDB.
+
+### Tâches effectuées
+
+- Correspondance des modalités EDUC et AGE.
+- Cohérence des effectifs avec les totaux FOR2.
+- Absence de doubles comptes et jointures géographiques.
+- Équivalence des données classiques et partitionnées.
+- Sauvegarde et relecture des fichiers produits.
+
+### Preuves
+
+- `notebooks/J13_diplomes_formation_bigdata.ipynb`
+- `sql/J13_extraction_FOR2.sql`
+- `data/interim/education/FOR2_partitionne/`
+- `data/processed/J13_indicateurs_diplomes_2023.parquet`
+- `data/processed/J13_benchmark_parquet.parquet`
+- `reports/figures/J13_correlation_formation_emploi.html`
+- `reports/figures/J13_carte_part_superieur_pct.html`
 
