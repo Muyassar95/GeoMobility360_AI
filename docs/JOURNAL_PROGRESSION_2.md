@@ -109,3 +109,41 @@
 - `reports/figures/J13_correlation_formation_emploi.html`
 - `reports/figures/J13_carte_part_superieur_pct.html`
 
+---
+
+## J14 — Ménages, familles et Big Data multifichier
+
+**Projet :** GeoMobility360 AI  
+**Date :** 14 décembre 2026  
+**Thématique :** Socioeconomic Intelligence, GeoAnalytics & Data Engineering
+
+### Travaux
+
+- Exploration des tableaux INSEE MEN4, MEN5, MEN6 et FAM1.
+- Suppression du paramétrage interactif dans Jupyter.
+- Identification des modalités à partir des références nationales INSEE.
+- Harmonisation des arrondissements parisiens.
+- Analyse de la taille et de la composition des ménages.
+- Analyse de la monoparentalité, des familles recomposées et du nombre d'enfants.
+- Construction de 30 variables analytiques communales.
+- Analyse multidimensionnelle avec l'emploi, les PCS et les diplômes.
+- Création de treemaps, sunbursts, heatmaps et cartes interactives.
+- Adaptation de la cartographie pour éviter la dépendance à WebGL.
+- Lecture multifichier Parquet et benchmark Pandas/DuckDB.
+
+
+### Tâches validées
+
+- Identification automatique des profils statistiques.
+- Complétude des modalités et absence de doubles comptes.
+- Équivalence des données partitionnées et originales.
+- Sauvegarde et relecture des fichiers produits.
+
+### Preuves
+
+- `notebooks/J14_menages_familles_bigdata.ipynb`
+- `data/interim/menages_familles/J14_configuration.json`
+- `data/processed/J14_indicateurs_menages_familles_2023.parquet`
+- `data/processed/J14_base_menages_familles.gpkg`
+- `reports/figures/J14_sunburst_familles.html`
+
