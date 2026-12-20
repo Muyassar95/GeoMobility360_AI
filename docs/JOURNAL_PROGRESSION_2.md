@@ -147,3 +147,48 @@
 - `data/processed/J14_base_menages_familles.gpkg`
 - `reports/figures/J14_sunburst_familles.html`
 
+---
+
+## J15 — Revenus, pauvreté et disparités socio-économiques
+
+**Projet :** GeoMobility360 AI\
+**Date :** 20 décembre 2026\
+**Thématique :** Socioeconomic Intelligence & Feature Engineering
+
+### Travaux
+
+- Acquisition et nettoyage des données INSEE Filosofi 2 de 2023.
+- Analyse des niveaux de vie médians et des taux de pauvreté.
+- Création d'indicateurs économiques relatifs à la région.
+- Introduction des fonctions SQL de classement avec DuckDB.
+- Segmentation des communes par quartiles.
+- Analyse des corrélations statistiques.
+- Cartographie interactive avec Plotly.
+- Introduction à la mesure des performances Pandas et DuckDB.
+
+### Résultats vérifiés
+
+- Communes géographiques : 1266
+- Communes fiscales : 1266
+- Jointures réussies : 1266 communes
+- Niveaux de vie disponibles : 1252
+- Taux de pauvreté disponibles : 543
+- Corrélation de Pearson : -0.805
+- Corrélation de Spearman : -0.833
+
+### Tâches validées
+
+- Compatibilité des millésimes géographiques.
+- Traitement des données soumises au secret statistique.
+- Cohérence des indicateurs économiques.
+- Rapprochement avec les données d'emploi et de chômage.
+- Sauvegarde et relecture des fichiers produits.
+
+### Preuves
+
+- notebooks/J15_revenus_pauvrete.ipynb
+- data/processed/J15_indicateurs_revenus_pauvrete_2023.parquet
+- data/processed/J15_audit_geographique.csv
+- reports/figures/J15_niveau_vie_median.html
+- reports/figures/J15_taux_pauvrete.html
+- reports/figures/J15_ecart_pauvrete.html
