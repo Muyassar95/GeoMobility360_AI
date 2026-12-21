@@ -192,3 +192,37 @@
 - reports/figures/J15_niveau_vie_median.html
 - reports/figures/J15_taux_pauvrete.html
 - reports/figures/J15_ecart_pauvrete.html
+
+---
+
+## J16 — Nationalité, immigration et analyse démographique territoriale
+
+**Date :** 21 décembre 2026  
+**Statut :** Validé  
+**Source :** INSEE — Recensement de la population 2023 (NAT1, IMG1/IMG2)  
+**Technologies :** Python, Pandas, DuckDB, SQL, GeoPandas, Plotly, Parquet.
+
+### Travaux réalisés
+- Traitement des données détaillées de nationalité et d'immigration à l'échelle communale en Île-de-France.
+- Construction des effectifs et proportions de personnes françaises, étrangères, immigrées et non immigrées.
+- Conservation des dimensions détaillées par âge et des dimensions d'origine pour les analyses futures.
+- Développement de requêtes SQL pour les comparaisons départementales.
+- Réalisation de cartographies interactives avec Plotly.
+- Structuration des données en couches Bronze, Silver et Gold.
+
+### Contrôles qualité
+- Vérification des codes INSEE et des dénominateurs.
+- Contrôle des doublons, des totaux et des valeurs manquantes.
+- Distinction entre nationalité et situation quant à l'immigration.
+- Vérification de la cohérence géographique des jointures.
+
+### Limites méthodologiques
+Les données proviennent du recensement et comportent des incertitudes statistiques. Les catégories « étrangère » et « immigrée » ne sont pas équivalentes. 
+
+### Livrables
+- `notebooks/J16_nationalite_immigration.ipynb`
+- `data/interim/J16_NAT1_IDF_detail_2023.parquet`
+- `data/interim/J16_IMG_IDF_detail_2023.parquet`
+- `data/processed/J16_indicateurs_nationalite_immigration_2023.parquet`
+- `reports/figures/J16_part_etrangers.html`
+- `reports/figures/J16_part_immigres.html`
