@@ -226,3 +226,46 @@ Les données proviennent du recensement et comportent des incertitudes statistiq
 - `data/processed/J16_indicateurs_nationalite_immigration_2023.parquet`
 - `reports/figures/J16_part_etrangers.html`
 - `reports/figures/J16_part_immigres.html`
+
+---
+
+## J17 — Migrations résidentielles et flux territoriaux
+
+**Projet :** GeoMobility360 AI\
+**Date :** 26 décembre 2026\
+**Thématique :** Residential Mobility Intelligence
+
+### Travaux
+
+- Acquisition des flux migratoires résidentiels INSEE 2023.
+- Harmonisation des identifiants géographiques.
+- Reconstitution de la commune de Paris.
+- Construction d'une table origine-destination.
+- Calcul des entrées, sorties et soldes résidentiels internes.
+- Développement de requêtes SQL paramétrées.
+- Construction d'une matrice départementale 8 × 8.
+- Visualisation interactive des flux résidentiels.
+
+### Résultats vérifiés
+
+- Communes étudiées : 1266.
+- Relations origine-destination : 34003.
+- Personnes ayant changé de commune dans la région : 501 373.
+- Total des entrées : 501 373.
+- Total des sorties : 501 373.
+- Solde régional interne : 0.
+
+### Limites méthodologiques
+
+L'analyse porte sur les échanges entre communes distinctes
+d'Île-de-France. Les échanges avec les autres régions et
+l'étranger sont exclus du bilan principal.
+
+Les faibles effectifs doivent être interprétés avec précaution.
+
+### Preuves
+
+- notebooks/J17_migrations_residentielles.ipynb
+- data/processed/J17_flux_od_idf_2023.parquet
+- data/processed/J17_bilan_communes_idf_2023.parquet
+- reports/figures/J17_matrice_departements.html
