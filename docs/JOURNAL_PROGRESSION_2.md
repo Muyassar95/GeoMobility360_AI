@@ -1,7 +1,7 @@
 ## J11 — Conditions d'emploi, secteurs économiques et initiation au Big Data
 
-**Projet :** GeoMobility360 AI  
-**Date :** 01 décembre 2026 
+**Projet :** GeoMobility360 AI\
+**Date :** 01 décembre 2026\
 **Thématique :** Socioeconomic Intelligence, Data Engineering & Big Data
 
 ### Travaux
@@ -269,3 +269,58 @@ Les faibles effectifs doivent être interprétés avec précaution.
 - data/processed/J17_flux_od_idf_2023.parquet
 - data/processed/J17_bilan_communes_idf_2023.parquet
 - reports/figures/J17_matrice_departements.html
+
+---
+
+## J18 — Logement, habitat et dynamiques résidentielles
+
+**Date :** 27 décembre 2026  
+**Statut :** À confirmer après contrôles  
+**Source :** INSEE — RP2023, tableaux détaillés du logement  
+**Géographie :** Communes d'Île-de-France, géographie 2026  
+**Technologies :** Python, Pandas, DuckDB, SQL, GeoPandas, Plotly, Parquet.
+
+### Travaux réalisés
+
+- Extraction et exploration des tableaux détaillés du logement avec DuckDB.
+- Analyse des catégories de logements : résidences principales, résidences secondaires, logements occasionnels et logements vacants.
+- Identification des modalités `OCS` et des périodes de construction `BUILD_END`.
+- Traitement des sous-totaux pour éviter le double comptage.
+- Construction des indicateurs de vacance sur le parc construit avant 2021.
+- Analyse des maisons, appartements, statuts d'occupation et nombres de pièces.
+- Conservation des données détaillées d'ancienneté résidentielle, de construction et d'équipement.
+- Construction d'une table Gold communale.
+- Analyses territoriales SQL et cartographie interactive.
+- Croisement exploratoire entre logement et mobilité résidentielle du J17.
+
+### Contrôles qualité
+
+- Unicité des codes INSEE communaux.
+- Vérification des modalités et des dénominateurs.
+- Identification des valeurs manquantes.
+- Contrôle des taux compris entre 0 et 100 %.
+- Vérification des jointures géographiques.
+
+### Limites méthodologiques
+
+Les indicateurs de vacance calculés à partir de `BUILD_END = Y_LT2021` concernent les logements construits avant 2021, et non nécessairement l'ensemble du parc de logements 2023.
+
+Les indicateurs de typologie et de statut d'occupation portent sur les résidences principales selon les champs disponibles dans les tableaux détaillés.
+
+Les indicateurs des différents champs ne doivent pas être comparés sans précaution.
+
+### Livrables
+
+- `notebooks/J18_logement_habitat.ipynb`
+- `data/processed/J18_indicateurs_logement_2023.parquet`
+- `data/processed/J18_habitat_mobilite_2023.parquet`
+- `reports/figures/J18_vacance_avant_2021.html`
+- `reports/figures/J18_maisons.html`
+- `reports/figures/J18_appartements.html`
+
+### Résultats
+
+- Communes étudiées : 1266
+- Résidences principales disponibles (Ile-de-France) : 5 358 835
+- Taux de vacance — parc avant 2021 (Ile-de-France) : 7.09%
+- Cartes produites : 3
