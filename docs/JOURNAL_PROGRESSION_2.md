@@ -275,7 +275,6 @@ Les faibles effectifs doivent être interprétés avec précaution.
 ## J18 — Logement, habitat et dynamiques résidentielles
 
 **Date :** 27 décembre 2026  
-**Statut :** À confirmer après contrôles  
 **Source :** INSEE — RP2023, tableaux détaillés du logement  
 **Géographie :** Communes d'Île-de-France, géographie 2026  
 **Technologies :** Python, Pandas, DuckDB, SQL, GeoPandas, Plotly, Parquet.
@@ -324,3 +323,58 @@ Les indicateurs des différents champs ne doivent pas être comparés sans préc
 - Résidences principales disponibles (Ile-de-France) : 5 358 835
 - Taux de vacance — parc avant 2021 (Ile-de-France) : 7.09%
 - Cartes produites : 3
+
+---
+
+## J19 — Detailed Socio-Professional Intelligence
+
+**Date :** 28 décembre 2026 
+**Source :** INSEE — Recensement de la population 2023  
+**Géographie :** Communes d'Île-de-France  
+**Technologies :** Python, Pandas, DuckDB, SQL, GeoPandas, Plotly, Parquet  
+
+### Objectifs
+
+Développer une analyse territoriale des professions et catégories socioprofessionnelles (PCS), en combinant les groupes agrégés et les catégories professionnelles détaillées.
+
+### Travaux réalisés
+
+- Extraction des données PCS issues du recensement INSEE 2023.
+- Analyse des huit grands groupes socioprofessionnels.
+- Identification des 29 catégories professionnelles détaillées.
+- Rattachement des 29 catégories aux six groupes professionnels correspondants.
+- Calcul des parts des huit groupes parmi la population de 15 ans ou plus.
+- Calcul des parts de chaque PCS détaillée au sein de son groupe parent.
+- Calcul des parts des PCS détaillées parmi les actifs occupés résidents.
+- Analyse des catégories par sexe.
+- Contrôles de couverture et signalement des faibles effectifs.
+- Pivot des catégories professionnelles en colonnes.
+- Construction d'une table communale de 59 colonnes : code INSEE, 29 effectifs et 29 proportions.
+- Analyse territoriale SQL avec DuckDB.
+- Production de cartes communales interactives avec Plotly.
+- Export des tables analytiques au format Parquet.
+
+### Méthodologie
+
+Deux champs statistiques sont conservés séparément :
+
+**POP6 :** population de 15 ans ou plus, répartie entre huit groupes socioprofessionnels.
+
+**NAV3 :** actifs occupés résidant dans la commune, répartis en 29 catégories professionnelles regroupées dans six groupes.
+
+Les proportions des catégories détaillées utilisent comme dénominateur l'effectif des actifs occupés du groupe correspondant.
+
+Les groupes 7 (retraités) et 9 (autres personnes sans activité professionnelle) ne sont pas subdivisés dans le référentiel des 29 catégories professionnelles.
+
+Les observations incomplètes ou de faible effectif sont identifiées afin de limiter les interprétations abusives.
+
+### Livrables principaux
+
+- Notebook J19 consacré aux PCS détaillées.
+- Table des huit groupes PCS.
+- Table longue des 29 catégories professionnelles.
+- Table pivotée communale de 59 colonnes.
+- Référentiel des codes et libellés PCS.
+- Table analytique des PCS par sexe.
+- Cartes interactives de spécialisation socioprofessionnelle.
+
